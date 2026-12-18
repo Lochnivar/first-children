@@ -7,7 +7,7 @@
 
 ## Core Concept
 
-Translucent, durable glazing for the Moreau family's central courtyard — an enclosed atrium serving as both greenhouse and shared living space. The courtyard design is a deliberate departure from the standard log-cabin form, chosen because a sealed central buffer zone is a better structural response to Ya'arnahal's winter severity (White Fangs, hard winters generally) than a single-envelope cabin footprint. Whether the courtyard/atrium approach is a Moreau-specific design or a broader regional adaptation remains open.
+Translucent, durable glazing for the Moreau family's central courtyard — an enclosed atrium serving as both greenhouse and shared living space. The courtyard design is a deliberate departure from the standard log-cabin form, chosen because a sealed central buffer zone is a better structural response to Ya'arnahal's winter severity (White Fangs, hard winters generally) than a single-envelope cabin footprint. **Resolved:** the courtyard/atrium is a broader regional adaptation, not Moreau-specific — it's also where an established homestead's stone water channel runs. See [Water and the Courtyard House](../settlement/water-and-the-courtyard-house.md).
 
 ## Source Material
 

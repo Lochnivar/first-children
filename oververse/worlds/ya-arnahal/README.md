@@ -22,6 +22,7 @@ Ya'arnahal is a frontier land-run world opened by the Land Grants Authority (LGA
 - **[locations/](locations/README.md)** — Nahal Junction, the twin rivers, the trunk-river backcountry
 - **[geography/](geography/README.md)** — The escarpment, Kitzigen Falls, the mega-lake, katabatic cold-snap hazard
 - **[ecology/](ecology/README.md)** — The Cottage Oak, Neomaples, named fauna
+- **[settlement/](settlement/README.md)** — Settler know-how, water safety, the courtyard house
 - **[books/](books/README.md)** — Book-level documentation
 - **[plots/](plots/README.md)** — Arcs, scenes, threads
 - **[meta/](meta/README.md)** — Premise, tone, continuity reference

@@ -41,6 +41,8 @@ Given how marginal the planet's overall energy balance is, there is no meaningfu
 
 **The mechanism is a hard reproductive bottleneck, not soft competitive disadvantage.** Ya'arnahal's biosphere and climate bottleneck ectothermic evolution at the individual level: the vast majority of any lineage reverting toward ectothermy simply doesn't survive to the next generation the first time that reversion is expressed. This isn't ectotherms losing out gradually to better-adapted endotherms over many generations — it's a filter so hard that a reversion essentially never gets the chance to persist or re-establish itself once endothermy is locked into a lineage. That's what makes the exclusion this total rather than just heavily favored. Endothermic analogues fill the niches ordinary ectotherms would occupy on a more temperate world: [Hummingbee](../ecology/hummingbee.md)s for pollination/social-flyer niches, a vole/lemming-style small mammal for keystone-prey-base niches (not yet detailed), and diverse fungi for decomposition.
 
+**Aquatic life is not an exception.** Water fauna meet the rule by abandoning gill respiration altogether: an endosymbiont runs their metabolism on oxygen-free fermentation, so they need no heat-leaking gills and can be sealed, insulated bodies. See [Aquatic Life](../ecology/aquatic-life.md).
+
 ## Sky
 
 In addition to the two suns already established (see [climate-and-geology.md — Sky](climate-and-geology.md)):
