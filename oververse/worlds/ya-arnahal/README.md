@@ -6,13 +6,13 @@
 
 ## Overview
 
-Ya'arnahal is a frontier land-run world opened by the Land Grants Authority (LGA), operating out of Mercara's Cross. A "cold rush" — no treasure resource; the land grant itself, bundled with a QWST homesteader package, is the draw, while the Authority's real motive is mesh densification and distributed prospecting, dressed as generosity and opened to all races at once to avoid the appearance of favoritism. Tonal target: *Little House on the Prairie* domestic competence fused with *Call of the Wild* / *White Fang* isolation — the System present as quiet, mostly-invisible structure rather than genre spectacle.
+Ya'arnahal is a frontier land-run world opened by the Land Grants Authority (LGA), operating out of Mercara's Cross. A "cold rush" — no treasure resource; the land grant itself is the draw (no QWST package: pineal-only), while the Authority's real motive is mesh densification and distributed prospecting, dressed as generosity and opened to all races at once to avoid the appearance of favoritism. Tonal target: *Little House on the Prairie* domestic competence fused with *Call of the Wild* / *White Fang* isolation — the System present as quiet, mostly-invisible structure rather than genre spectacle.
 
-**A working reference for the Ya'arnahal novel(s), working title *Little House on Maple Valley*.**
+**A working reference for the Ya'arnahal novel(s), working title *Little House on the Pemi*.**
 
 ## Framework Elements Demonstrated
 
-- QWAN/QWST/iQuest mechanics — nodal, range-limited mesh made settler-visible by low density; standalone/cache-and-reconcile QWST behavior (see [../../mechanics/qwan.md](../../mechanics/qwan.md))
+- QWAN pineal mechanics only (pineal-only, decided Dec 2026) — passive, range-limited, spotty mesh made visible by low density; presence records carried by visitors. The older QWST design is superseded
 - Mercara's Cross infrastructure — LGA chartered under Cross contract/ledger infrastructure (see [../mercara-cross.md](../mercara-cross.md), Platform 1249)
 - theway as the LitRPG mechanical implementation — a real, corner-of-vision HUD exists; the setting demotes its narrative centrality, not its visibility
 
@@ -20,7 +20,7 @@ Ya'arnahal is a frontier land-run world opened by the Land Grants Authority (LGA
 
 - **[characters/](characters/README.md)** — Protagonist and supporting cast
 - **[locations/](locations/README.md)** — Nahal Junction, the twin rivers, the trunk-river backcountry
-- **[geography/](geography/README.md)** — The escarpment, Kitzigen Falls, the mega-lake, katabatic cold-snap hazard
+- **[geography/](geography/README.md)** — The escarpment, Merrimack Falls, the mega-lake, katabatic cold-snap hazard
 - **[ecology/](ecology/README.md)** — The Cottage Oak, Neomaples, named fauna
 - **[settlement/](settlement/README.md)** — Settler know-how, water safety, the courtyard house
 - **[books/](books/README.md)** — Book-level documentation
@@ -30,7 +30,7 @@ Ya'arnahal is a frontier land-run world opened by the Land Grants Authority (LGA
 ## Quick Navigation
 
 ### Series Structure
-- **Book 1:** [Little House on Maple Valley](books/book1/README.md) — arrival, claim, first winter
+- **Book 1:** [Little House on the Pemi](books/book1/README.md) — arrival, claim, first winter
 
 ### Key Documents
 - **[World bible / framework summary](../ya-arnahal.md)** — LGA, the System reframed, geography, ecology, sky, open items
@@ -42,7 +42,7 @@ Ya'arnahal is a frontier land-run world opened by the Land Grants Authority (LGA
 
 - **The LGA:** Land Grants Authority, Cross-chartered, three-part motive (mesh density, distributed prospecting, preemptive multi-race opening)
 - **The "cold rush":** survival is the stakes, not treasure
-- **The System:** QWAN (pineal, range-limited node broadcast) + QWST (amygdala, standalone-capable, cache-and-reconcile) — visible on Ya'arnahal only because density is low, not because it's a different system
+- **The System:** pineal-only — people are passive network nodes; no QWST, no HUD. Coverage is spotty, so remote claims depend on visitors carrying presence records to town
 - **Claim registration:** a network operation — the mechanical basis for claim jumping resolving in a settler's absence
 - **Nahal Junction:** capital, LGA seat, Cross terminus (Platform 1249), named for the land-grant/allotment root, not the river it happens to sit on
 - **The protagonist:** solo Earth-refugee emigrant, Summer-of-Chaos displacement track, claiming latecomer's ground below the Junction

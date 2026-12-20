@@ -1,11 +1,11 @@
-# Nick Ratkowski
+# Nick Moreau
 
 **Status:** Main
 **Role:** Sarah's husband; co-MC status confirmed, exact POV structure (dual-POV vs. Sarah as sole POV with Nick as a major character) not yet decided
 **First Appearance:** `ecology/rainbow-heather.md` (transplants heather at Sarah's direction, shares in the soil-chemistry discovery)
 
 ## Basic Information
-- **Full Name:** Nick Ratkowski (surname inferred from Sarah/Ann; not yet independently confirmed)
+- **Full Name:** Nick Moreau (surname inferred from Sarah/Ann; not yet independently confirmed)
 - **Age:** TBD
 - **Gender/Pronouns:** He/him
 - **Occupation/Title:** Homesteader, Maple Valley, alongside Sarah
@@ -18,8 +18,8 @@ TBD — confirmed so far only through the heather scene: patient enough to run a
 TBD. Relationship to Sarah's Summer-of-Chaos refugee-settler backstory (fellow refugee, economic settler, met after arrival, etc.) not yet established — don't assume he shares her track.
 
 ## Relationships
-- **Sarah Ratkowski** — wife
-- **Ann Ratkowski** — presumed father, not yet explicitly confirmed on the page
+- **Sarah Moreau** — wife
+- **Ann Moreau** — presumed father, not yet explicitly confirmed on the page
 
 ## Character Arc
 - **Beginning:** TBD

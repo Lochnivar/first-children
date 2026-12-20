@@ -1,7 +1,16 @@
-# Book 1: Little House on Maple Valley (working title)
+# Book 1: Little House on the Pemi (working title)
 
 **Status:** In Development
-**Primary POV:** Sarah Ratkowski, third-person limited (confirmed by prose). **Open question:** Nick is now confirmed co-MC status (see [characters/main/nick.md](../../characters/main/nick.md)) — whether this means dual-POV chapters or Sarah stays sole POV with Nick as a major character isn't decided yet. Don't assume dual-POV in future drafting without checking
+**Primary POV:** Sarah Moreau, third-person limited (confirmed by prose). **Open question:** Nick is now confirmed co-MC status (see [characters/main/nick.md](../../characters/main/nick.md)) — whether this means dual-POV chapters or Sarah stays sole POV with Nick as a major character isn't decided yet. Don't assume dual-POV in future drafting without checking
+
+## Needs Revision (Dec 2026 decisions)
+
+These passages were written before the decisions below. The prose is the author's; it's flagged here, not rewritten.
+
+- **Pineal-only, no QWST/HUD.** `Chapter 1`: Nick tracking the whole family as HUD dots ("I checked my HUD and noted the six blue dots…"), plus Sarah's "If you had your own HUD" line. `snippets/snippet1-open.md` has the same passage. `snippets/saras-open.md`: Ann as a "QWST-enabled eight-year-old" and her "level 3 child senses."
+- **Surname now Moreau.** Already swapped mechanically in `snippets/saras-open.md` ("Moreau homestead," "Ann Moreau"); check it reads right.
+- **Homestead placement.** Now on the upper plateau, about a week east of Maple Ford along the Pemi. Check any prose that places it below the escarpment or in Maple Valley's lower reaches.
+- **The Structure section below** still describes the opening as "HUD/QWST present but demoted"; superseded.
 
 ## Overview
 

@@ -8,9 +8,9 @@
 TBD — prose description not yet drafted.
 
 ## Geography
-**Corrected:** Nahal Junction does *not* sit at the twin-river confluence — that's [Kitzigen Falls](../../geography/climate-and-geology.md), a distinct location down at the escarpment. Nahal Junction instead sits at the **western** terminus of the main arterial road, in the fertile land *between* the twin rivers (not on either river directly). A second road forms a T-intersection at Nahal Junction, running **north-south** to settlements built directly on each of the two rivers (one north, one south). The main arterial road continues **east** from Nahal Junction, crossing the escarpment near Kitzigen Falls, into the trunk-river backcountry — consistent with the escarpment "facing east" already established in the geology material, a good fit rather than a coincidence.
+**Corrected:** Nahal Junction does *not* sit at the twin-river confluence — that's [Merrimack Falls](../../geography/climate-and-geology.md), a distinct location down at the escarpment. Nahal Junction instead sits at the **western** terminus of the main arterial road, in the fertile land *between* the twin rivers (not on either river directly). A second road forms a T-intersection at Nahal Junction, running **north-south** to settlements built directly on each of the two rivers (one north, one south). The main arterial road continues **east** from Nahal Junction, crossing the escarpment near Merrimack Falls, into the trunk-river backcountry — consistent with the escarpment "facing east" already established in the geology material, a good fit rather than a coincidence.
 
-Likely reading, not yet fully confirmed: new arrivals from the Cross land at Nahal Junction first — the safe, dense, administrative anchor — then travel east down the arterial road, through the escarpment threshold at Kitzigen Falls, into the harsher backcountry (Maple Valley, Green's Grant). See [world bible — Geography](../../../ya-arnahal.md) and [Geology & Climate](../../geography/climate-and-geology.md).
+Likely reading, not yet fully confirmed: new arrivals from the Cross land at Nahal Junction first — the safe, dense, administrative anchor — then travel east down the arterial road, through the escarpment threshold at Merrimack Falls, into the harsher backcountry (Maple Valley, Green's Grant). See [world bible — Geography](../../../ya-arnahal.md) and [Geology & Climate](../../geography/climate-and-geology.md).
 
 ## Culture & Society
 LGA administrative seat — claims office, homesteader package distribution point. Densest mesh on the planet; QWST here behaves close to the trope LitRPG default (near-continuous sync), in contrast to the backcountry.
@@ -24,7 +24,7 @@ Densest node concentration on Ya'arnahal. Law enforcement and mesh density both 
 ## Notable Locations
 - **LGA Claims Office:** TBD
 - **Cross terminus / Platform 1249 gate:** TBD
-- **The T-intersection:** main arterial road (western terminus at Nahal Junction, running east to Kitzigen Falls, where it ends — no maintained road continues past the Falls into the backcountry) crosses a second, north-south road running to the two river-side settlements — TBD names for those settlements
+- **The T-intersection:** main arterial road (western terminus at Nahal Junction, running east to Merrimack Falls, where it ends — no maintained road continues past the Falls into the backcountry) crosses a second, north-south road running to the two river-side settlements — TBD names for those settlements
 
 ## Key Events
 TBD

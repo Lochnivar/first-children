@@ -13,7 +13,7 @@ Part of the practical, passed-along know-how of colonizing Ya'arnahal — the ki
 
 The biological reason (see [Aquatic Life — Water Chemistry](../ecology/aquatic-life.md)): the cellulose-breaking film that feeds the river's fermenter fish thrives wherever water sits against wood or plant matter. Still water turns tea-colored, acidic, and sour. Fast, cold, oxygenated water stays clean.
 
-**Winter:** when the river freezes over, settlers chop through to the still-flowing water underneath, or melt snow (clean — no plant matter in it). Both are ordinary winter chores.
+**Winter:** the rivers are wide and shallow, and in a long winter they can freeze to the bottom in places. Settlers can only chop through where water keeps flowing underneath: deep pools, fast stretches, and above all spring-fed spots, since cave-fed springs stay slightly above freezing all year (see [Karst](../geography/climate-and-geology.md)). Knowing where those are is local knowledge only staying teaches. Otherwise it's melted snow (clean — no plant matter in it).
 
 ## Why Wells and Barrels Don't Work
 
@@ -45,7 +45,7 @@ Homesteads near running water dig and stone-line a channel from the river **thro
 
 - **Stone, not wood** — consistent with the still-water-plus-wood rule.
 - **Routed through the courtyard, not the rooms.** Near-freezing water running through living space is a constant heat drain on a planet where heat is precious. In the courtyard buffer zone, running water won't freeze and the living rooms stay dry and warm. Covering the channel with stone slabs where it passes close to rooms is a likely refinement.
-- **A sign of an established household.** Digging and lining a channel is serious labor. A first-year claimant hauls water; a channel is something a family builds toward. A natural homestead-progress arc (e.g. the Ratkowskis, hauling water early, building a channel later).
+- **A sign of an established household.** Digging and lining a channel is serious labor. A first-year claimant hauls water; a channel is something a family builds toward. A natural homestead-progress arc: a new household hauls water early and builds a channel later.
 
 **Real-world precedent:** in Harie, Shiga Prefecture, Japan, spring water is channeled through houses into kitchen basins called **kabata**, where resident carp eat food scraps and keep the water clean.
 

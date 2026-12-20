@@ -4,7 +4,7 @@
 
 ## Book Structure
 
-### Book 1: Little House on Maple Valley (working title)
+### Book 1: Little House on the Pemi (working title)
 - Arrival, claim, first winter
 - See: `book1/` directory
 

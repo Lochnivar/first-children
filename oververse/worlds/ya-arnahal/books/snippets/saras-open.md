@@ -1,8 +1,8 @@
-"Papa Bear's Here!" little Ann squealed as she bolted through the sturdy wooden door into the kitchen of the Ratkowski homestead.  The door was thankfully sturdy enough to handle all the enthusiasm a QWST-enabled eight-year-old could generate.
+"Papa Bear's Here!" little Ann squealed as she bolted through the sturdy wooden door into the kitchen of the Moreau homestead.  The door was thankfully sturdy enough to handle all the enthusiasm a QWST-enabled eight-year-old could generate.
 
 Sarah winced as the door slammed against the wall behind.  With QWST-enhanced enthusiasm came the equally enhanced muscles and not even Sarah had learned to effectively modulate her new strenght, let alone an excited eight-year-old.  Luckily for the hinges and the wall, the System provided governor protocols in little Ann's child package which limited Ann's effective strength to something like one and a half times what a typical eight-year-old Earth human child could generate.  So even at full enthusiasm levels, Ann mrely left dents and scuffs in the wall rather than holes or damaged hinges.
 
-"Ann Ratkowski!"  Sarah had to work at keeping the sterness in her voice.  "You are not a wild near-wolf.  And that's Marshall Pelask!  Bruin don't like to be called 'bears'!"
+"Ann Moreau!"  Sarah had to work at keeping the sterness in her voice.  "You are not a wild near-wolf.  And that's Marshall Pelask!  Bruin don't like to be called 'bears'!"
 
 Sarah's gaze might have given even basilisks pause, but it bounced off Ann with little effect as the little girl ran off to let the rest of the family know.
 

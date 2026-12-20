@@ -43,6 +43,10 @@ Fermentation extracts only ~8% of the energy that full oxygen-burning gets from 
 - **Can live where nothing else can** — stagnant ponds, oxygen-dead pools under winter ice
 - **Meat may carry a faint sour or fermented tang**, stronger in late-winter fish *(proposed — settler-texture detail, not confirmed)*
 
+## Overwintering
+
+The rivers are wide and shallow and can freeze to the bottom in places. The fish survive winter in the few spots that stay open: deep pools, fast stretches, and especially spring-fed pools, which stay slightly above freezing all year (see [Karst](../geography/climate-and-geology.md)). Those are also where settlers draw winter water, so the winter fish grounds and the winter water sources are the same few places, where people, fish and predators (ash bears included) all meet.
+
 ## Water Chemistry Consequence
 
 Where the film works hardest — still pools, jam backwaters, anywhere plant matter sits in standing water — the water turns tea-colored, acidic, and faintly sour-smelling as breakdown products leak into it. Fast, cold, well-oxygenated running water stays clean. This is the biological basis for the settler rule *"don't drink still water"* and for the shape of Ya'arnahal homestead architecture — see [Water and the Courtyard House](../settlement/water-and-the-courtyard-house.md).
