@@ -130,12 +130,12 @@ The five talents manifest separately:
 
 Schools are cognitive frameworks developed by mortal practitioners to make the Quantumancy talent stable and survivable. They are not a separate category of ability — they are a management system for the active talent. A school gives the practitioner's mind a filter: perceive only what the framework models, manipulate only what you can perceive. The framework is the anchor that replaces the practitioner's need to sustain everything consciously.
 
-Different schools externalize or organize the framework differently. Kan-ji builds the framework into written script. Prismari builds it into glass structures. Other schools use other vehicles. All serve the same function: converting raw, haze-inducing Quantumancy into something a mortal mind can sustain.
+Different schools externalize or organize the framework differently. Kan-ji builds the framework into written script, completed by a trained mind at the moment of use. Prismari builds it into glass structures that persist as environmental or portable anchors. Alchemy builds it into brewed substances, completed at the moment of brewing rather than use — making it the only school whose finished work is portable to non-practitioners. Other schools may use other vehicles still. All serve the same function: converting raw, haze-inducing Quantumancy into something a mortal mind can sustain.
 
 Passive talent holders do not use schools. Schools exist for Quantumancy only.
 
 See [../rules/school-framework-anchors.md](../rules/school-framework-anchors.md) for the oververse mechanics of cognitive anchors.  
-See [kan-ji.md](kan-ji.md) and [prismari.md](prismari.md) for documented God-Empire era schools.
+See [kan-ji.md](kan-ji.md) and [prismari.md](prismari.md) for documented God-Empire era schools (Iolanu-origin), and [alchemy.md](alchemy.md) for the substance-based pattern (origin-agnostic, available to any world).
 
 ## Power Combinations
 

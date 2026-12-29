@@ -11,6 +11,9 @@ This directory contains framework magic system documentation - how quantum abili
 ## Contents
 
 - **[Quantumancy](quantumancy.md)** - Full quantum manipulation (First Children) and fragmented versions (mortals)
+- **[Kan-ji](kan-ji.md)** - Script-based school of Quantumancy (Iolanu, God-Empire era)
+- **[Prismari](prismari.md)** - Glass/architecture-based school of Quantumancy (Iolanu, God-Empire era)
+- **[Alchemy](alchemy.md)** - Substance-based school of Quantumancy (origin-agnostic pattern, not tied to one world)
 
 ---
 
