@@ -41,7 +41,8 @@ Fermentation extracts only ~8% of the energy that full oxygen-burning gets from 
 - **Defense by armor, size, and hiding** rather than speed; possibly safety in groups
 - **Waste gases vented through gut or skin** — CO₂, ethanol, possibly methane. Bubbles rising where they feed is a plausible visible tell *(proposed)*
 - **Can live where nothing else can** — stagnant ponds, oxygen-dead pools under winter ice
-- **Meat may carry a faint sour or fermented tang**, stronger in late-winter fish *(proposed — settler-texture detail, not confirmed)*
+- **Meat carries a faint sour or fermented tang**, stronger in late-winter fish — a direct readout of how much fermentation byproduct has built up in the animal by the time it's caught, not spoilage
+- **Butchering risk is spoilage speed, not flavor:** nick the fermentation gut and its live endosymbiont culture and half-processed sugars spill into the body cavity, seeding bacterial growth through the rest of the carcass — the same reason real field-dressing technique is built around not puncturing an animal's gut. A cleanly dressed fish keeps; a gut-nicked one needs to be eaten or preserved fast or it's a loss. A real skill gap between a green claimant and someone who's dressed a hundred of these.
 
 ## Overwintering
 
@@ -51,11 +52,21 @@ The rivers are wide and shallow and can freeze to the bottom in places. The fish
 
 Where the film works hardest — still pools, jam backwaters, anywhere plant matter sits in standing water — the water turns tea-colored, acidic, and faintly sour-smelling as breakdown products leak into it. Fast, cold, well-oxygenated running water stays clean. This is the biological basis for the settler rule *"don't drink still water"* and for the shape of Ya'arnahal homestead architecture — see [Water and the Courtyard House](../settlement/water-and-the-courtyard-house.md).
 
+## Human Use: Starter Culture and Fish Beer *(proposed)*
+
+Settlers aren't limited to eating the fish — the endosymbiont itself can be kept and used, the same way a sourdough starter or kombucha mother is kept alive indefinitely rather than remade from scratch each time. Scraped or rendered from a fresh-dressed fish's fermentation gut and fed on sugar, the culture goes on fermenting outside the animal.
+
+This isn't a settler invention out of nothing — it's domesticating a process the ecosystem already runs unsupervised. Real brewing splits into two stages: saccharification (starch/cellulose → sugar) and fermentation (sugar → alcohol). Ya'arnahal's aquatic ecosystem already runs both stages, across two different organisms — the film does the saccharification (see Food Chain), the fish gut culture does the fermentation — which is also why standing water already tastes sour per Water Chemistry Consequence: the planet is brewing without anyone controlling it. Settlers deliberately combining film-processed sugars with a kept fermentation-gut culture, rather than just avoiding the wild version, is a short step. Working name: **fish beer** *(open — may earn its own name)*.
+
+**The real danger is niche takeover, not the culture itself.** A living, dominant endosymbiont culture sours its own environment with its ethanol/lactate output, and that's exactly what keeps it safe — the same competitive-exclusion principle that makes a healthy sourdough starter, kimchi, or sauerkraut safe to eat: the fermenting organism's own acid/alcohol output makes the niche hostile to anything worse. The anaerobic niche this fish occupies is exactly the niche real-world *Clostridium botulinum* wants, which is why several real-world fermented-fish traditions carry genuine, well-documented botulism risk. In Ya'arnahal, an equivalent toxin-producing anaerobe is presumably always present at background, harmless levels — rare specifically *because* the endosymbiont holds the niche. Let a kept starter go weak, neglected, cross-contaminated, or sit at the wrong temperature, and that opponent can take the niche instead and bloom to dangerous toxin levels.
+
+This scopes the risk cleanly: a freshly caught, promptly dressed fish is food, same as any game animal (see Physical Traits — butchering risk above). The real skill and folklore belongs to **starter-keeping**: a starter that smells sour is normal; one that smells *wrong* gets thrown out, not nursed back — the same instinct real ferment-keepers already have, raised to real stakes here.
+
 ## Open Questions
 
 - **Small fish.** Even without gills, small warm-blooded bodies lose heat fastest. Do minnow-scale fish exist (needing a separate answer), or do Ya'arnahal's rivers simply lack small fry — a strange absence Earth-born settlers would notice?
-- **What "fishing" means for Logan.** If the catch is slow, thick-hided grazers, Logan's fishing is closer to hunting: spear, net, gaff, or heavy baited line, then butchering. The Earth word "fishing" sticking to something hog-scale would fit the settler-naming pattern. Needs to agree with Chapter 1 either way.
-- **Names** for the fermenter fish (or fish types) and the film.
+- **What "fishing" means for Logan.** If the catch is slow, thick-hided grazers, Logan's fishing is closer to hunting: spear, net, gaff, or heavy baited line, then butchering — and butchering now has a real skill component, since a clean gut-pull keeps the catch and a nicked one starts spoiling fast (see Physical Traits). The Earth word "fishing" sticking to something hog-scale would fit the settler-naming pattern. Needs to agree with Chapter 1 either way.
+- **Names** for the fermenter fish (or fish types), the film, and the fish-beer starter/product.
 - **Insects / invertebrates** in the water — still unconfirmed planet-wide (see Ectothermy Exclusion).
 - **Scope of the endosymbiosis.** Currently treated as an aquatic lineage feature. Raised but not adopted: if the merger were ancient enough to sit under *all* complex life, it would give the global ectothermy exclusion a biological mechanism alongside the climatic one.
 
